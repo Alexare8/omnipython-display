@@ -226,3 +226,4 @@ __marimo__/
 # Added by hand
 omnipython-builds/
 examples/
+board_config.py
